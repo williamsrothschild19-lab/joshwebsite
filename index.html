@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Josh Shachar | Innovation Portfolio</title>
+
+<style>
+
+/* RESET */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI, sans-serif;
+}
+
+body{
+margin:0;
+padding:0;
+font-family:Segoe UI, sans-serif;
+color:rgb(157, 237, 36);
+
+background-image: url("back1.jpeg");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+background-attachment: fixed;
+}
+
+
+/* BACKGROUND */
+
+body::before{
+content:"";
+position:fixed;
+top: 0;
+left: 0;
+width:100%;
+height:100%;
+background: rgba(172, 9, 9, 0.6)
+animation:bgmove 18s linear infinite;
+z-index:-1;
+}
+
+@keyframes bgmove{
+0%{transform:translate(0,0)}
+50%{transform:translate(-15%,-10%)}
+100%{transform:translate(0,0)}
+}
+
+/* NAVBAR */
+
+header{
+position:fixed;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:rgba(0,0,0,0.3);
+backdrop-filter:blur(10px);
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+}
+
+nav a{
+margin-left:25px;
+text-decoration:none;
+color:white;
+transition:.3s;
+}
+
+nav a:hover{
+color:#4ea1ff;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+text-align:center;
+
+background-image:
+linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.7)),
+url("josh.jpeg");
+
+background-size:cover;
+background-position:center;
+}
+
+.profile-pic{
+width:180px;
+height:180px;
+border-radius:50%;
+overflow:hidden;
+margin-bottom:20px;
+border:4px solid #4ea1ff;
+box-shadow:0 0 25px rgba(78,161,255,0.7);
+}
+
+.profile-pic img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:10px;
+background:linear-gradient(90deg,#4ea1ff,#9d7bff);
+-webkit-background-clip:text;
+color:transparent;
+}
+
+.hero p{
+font-size:22px;
+margin-bottom:25px;
+}
+
+/* BUTTONS */
+
+.btn{
+padding:12px 28px;
+border-radius:30px;
+background:#4ea1ff;
+color:white;
+text-decoration:none;
+margin:8px;
+display:inline-block;
+transition:.3s;
+}
+
+.btn:hover{
+box-shadow:0 0 20px #4ea1ff;
+}
+
+.btn-outline{
+background:none;
+border:2px solid rgb(59, 135, 234);
+}
+
+/* SECTIONS */
+
+section{
+padding:100px 10%;
+text-align:center;
+}
+
+h2{
+font-size:36px;
+margin-bottom:40px;
+color: #4ea1ff;
+}
+
+/* ABOUT */
+
+.about-container{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+max-width:900px;
+margin:auto;
+}
+
+.about-container img{
+width:100%;
+border-radius:12px;
+}
+
+/* GRID */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+/* CARDS */
+
+.card{
+padding:30px;
+border-radius:15px;
+background:rgba(14, 13, 13, 0.7);
+border:1px solid rgba(15, 15, 15, 0.5);
+transition:.4s;
+}
+
+.card:hover{
+transform:scale(1.05);
+box-shadow:0 0 25px rgba(7, 41, 108, 0.4);
+}
+
+.card h3{
+color:#0b81f7;
+margin-bottom:10px;
+}
+
+/* TIMELINE */
+
+.timeline{
+max-width:700px;
+margin:auto;
+}
+
+.timeline-item{
+background:rgba(213, 14, 14, 0.6);
+padding:20px;
+border-left:3px solid #4ea1ff;
+margin-bottom:15px;
+text-align:left;
+border-radius:10px;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:40px;
+background:#01040e;
+margin-top:50px;
+}
+
+/* MOBILE */
+
+@media(max-width:800px){
+
+.hero h1{
+font-size:40px;
+}
+
+.about-container{
+grid-template-columns:1fr;
+}
+
+nav{
+display:none;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Josh Shachar</div>
+
+<nav>
+<a href="#about">About</a>
+<a href="#innovations">Innovations</a>
+<a href="#timeline">Timeline</a>
+<a href="#patents">Patents</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+
+<section class="hero">
+
+<div class="profile-pic">
+<img src="robot2.jpeg">
+</div>
+
+<h1>Josh Shachar</h1>
+
+<p>Inventor • Scientist • Entrepreneur</p>
+
+<a href="#innovations" class="btn">Explore Innovations</a>
+<a href="#contact" class="btn btn-outline">Contact</a>
+
+</section>
+
+
+<section id="about">
+
+<h2>About</h2>
+
+<div class="about-container">
+
+<div>
+
+<p>
+
+Josh Shachar is an inventor and entrepreneur focused on developing
+advanced medical technologies including magnetic navigation systems,
+robotic surgery platforms, and biosensor diagnostics.
+
+His innovations contribute to improving minimally invasive surgery,
+precision robotics, and intelligent healthcare systems.
+
+</p>
+
+</div>
+
+<img src="robot2.jpeg">
+
+</div>
+
+</section>
+
+
+<section id="innovations">
+
+<h2>Innovations</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Magnetic Navigation</h3>
+<p>Robotic catheter systems guided by magnetic fields.</p>
+</div>
+
+<div class="card">
+<h3>Biosensor Diagnostics</h3>
+<p>Advanced platforms for early disease detection.</p>
+</div>
+
+<div class="card">
+<h3>Implantable Drug Delivery</h3>
+<p>Smart pumps delivering targeted therapies.</p>
+</div>
+
+<div class="card">
+<h3>Medical Robotics</h3>
+<p>Next-generation robotic surgical tools.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="timeline">
+
+<h2>Innovation Timeline</h2>
+
+<div class="timeline">
+
+<div class="timeline-item">
+<strong>2001</strong> — Magnetic catheter navigation prototype
+</div>
+
+<div class="timeline-item">
+<strong>2009</strong> — Robotic navigation systems advancement
+</div>
+
+<div class="timeline-item">
+<strong>2016</strong> — Biosensor detection breakthrough
+</div>
+
+<div class="timeline-item">
+<strong>2023</strong> — Intelligent surgical robotics technology
+</div>
+
+</div>
+
+</section>
+
+
+<section id="patents">
+
+<h2>Patent Technology</h2>
+
+<div class="grid">
+
+<div class="card">Magnetic Navigation System</div>
+<div class="card">Catheter Control Platform</div>
+<div class="card">Microfluidic Detection Device</div>
+<div class="card">Implantable Drug Pump</div>
+
+</div>
+
+</section>
+
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<p>Email: contact@example.com</p>
+
+<p>Research collaborations • Technology partnerships</p>
+
+</section>
+
+
+<footer>
+
+<p>© 2026 Josh Shachar | Innovation Portfolio</p>
+
+</footer>
+
+</body>
+</html>
